@@ -1,0 +1,15 @@
+{
+  "name": "Strawberry Puzzle",
+  "short_name": "Puzzle",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ff4d6d",
+  "icons": [
+    {
+      "src": "/icon1.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

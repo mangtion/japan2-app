@@ -1,0 +1,38 @@
+import React from "react"
+import type { Metadata, Viewport } from "next"
+import { Noto_Sans_KR } from "next/font/google"
+
+import "./globals.css"
+
+const _notoSansKR = Noto_Sans_KR({
+  subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700"],
+})
+
+export const metadata: Metadata = {
+  title: "STRAVERLY - Hakodate Story Travel",
+  description:
+    "Story + Travel. Explore Hakodate through themed stories, mystery puzzles, and cultural adventures. Collect puzzle pieces and discover hidden tales.",
+  generator: "v0.app",
+    manifest: "/manifest.json",
+}
+
+export const viewport: Viewport = {
+  themeColor: "#E94560",
+  width: "device-width",
+  initialScale: 1,
+  maximumScale: 1,
+  userScalable: false,
+}
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode
+}>) {
+  return (
+    <html lang="ko">
+      <body className="font-sans antialiased">{children}</body>
+    </html>
+  )
+}
