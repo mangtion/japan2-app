@@ -1,8 +1,36 @@
-# STRAVERLY
+<h1 align="center">STRAVERLY</h1>
 
-**하코다테를 이야기로 여행하고, 짐은 노면전차로 먼저 보내는 모바일 웹 프로토타입입니다.**
+<p align="center">하코다테 여행 모바일 웹</p>
 
-Story와 Travel을 합친 이름입니다. 2026년 2월 건양대–하코다테미래대 글로벌 문제해결 워크숍(6일)에서 만들어 우수상을 받았습니다. 저는 팀에서 서비스 구현을 맡았습니다.
+<img src="docs/images/banner.png" width="100%" alt="STRAVERLY: 하코다테를 이야기로 여행하고, 짐은 노면전차로 먼저 보내는 모바일 웹 프로토타입입니다.">
+
+<p align="center">
+<img src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&amp;logoColor=white" height="22" alt="Next.js">
+<img src="https://img.shields.io/badge/React-087EA4?logo=react&amp;logoColor=white" height="22" alt="React">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&amp;logoColor=white" height="22" alt="TypeScript">
+<img src="https://img.shields.io/badge/Tailwind_CSS-0891B2?logo=tailwindcss&amp;logoColor=white" height="22" alt="Tailwind CSS">
+</p>
+
+## 한눈에 보기
+
+<table>
+<tr><th width="100" align="left">개요</th><td width="800">하코다테를 이야기로 여행하고, 짐은 노면전차로 먼저 보내는 모바일 웹 프로토타입입니다.</td></tr>
+<tr><th width="100" align="left">기간</th><td width="800">2026.02 (6일)</td></tr>
+<tr><th width="100" align="left">팀</th><td width="800">한·일 혼성팀</td></tr>
+<tr><th width="100" align="left">목적</th><td width="800">짐 걱정 없이 하코다테의 이야기를 따라 여행하게 합니다.</td></tr>
+<tr><th width="100" align="left">주요 기능</th><td width="800">• 미스테리, 역사, 음식 같은 주제별 경로<br>• 거점과 시간, 짐 크기를 골라 배송 예약<br>• 짐 위치 확인, 한국어·일본어·영어 지원</td></tr>
+<tr><th width="100" align="left">내 역할</th><td width="800"><b>서비스 구현</b></td></tr>
+<tr><th width="100" align="left">결과</th><td width="800"><b>건양대–하코다테미래대 글로벌 문제해결 워크숍 우수상 (2026.02).</b> 서버 없이 예시 데이터로 화면 흐름을 보여 주는 단계입니다.</td></tr>
+</table>
+
+<p align="center">
+<a href="#화면">화면</a> ·
+<a href="#기능">기능</a> ·
+<a href="#실행">실행</a> ·
+<a href="#구조">구조</a>
+</p>
+
+## 화면
 
 | 홈 | 스토리 탐색 | 짐 배송 예약 | 짐 추적 |
 |:---:|:---:|:---:|:---:|
@@ -17,10 +45,6 @@ Story와 Travel을 합친 이름입니다. 2026년 2월 건양대–하코다테
 - **다국어**: 한국어, 일본어, 영어를 지원합니다.
 
 > 화면 흐름을 보여주는 프로토타입입니다. 서버는 없으며, 경로·예약·배송 정보는 `lib/mock-data.ts`의 예시 데이터입니다.
-
-## 기술 스택
-
-Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS 3 · shadcn/ui
 
 ## 실행
 
